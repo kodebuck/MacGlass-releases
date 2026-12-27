@@ -15,11 +15,14 @@ Run it and click **Install**. MacGlass starts straight away and from then on sta
 
 ## ✨ What you get
 
-- **Real frosted glass.** The dock, top bar and panels blur whatever is behind them. Five themes, including **Pure glass**, which is clear glass with no colour of its own.
+- **Real frosted glass.** The dock, top bar and panels blur whatever is behind them. Several themes, including **Liquid glass**, which bends what is behind it, and **Pure glass**, which is clear glass with no colour of its own.
 - **Glass dock.** Icons magnify under the pointer. You can pin your apps, drag to reorder and drop files onto apps. Hold a dragged file over an app's icon and its window comes forward, so you can drop the file anywhere in it; if the app isn't open, it opens. Drop any folder on the dock to keep it as a stack, next to Downloads and the Recycle Bin. Red badges show an app's new notifications.
 - **Windows that fly into the dock.** Minimized windows shrink into their own dock icon and come back from it.
 - **Window previews and jump lists.** Hover a running app to see its windows. Right-click it for recent files and tasks.
 - **Top bar.** It shows the app you're in plus Wi-Fi, sound, battery, keyboard language, clock and calendar, and all your tray icons. Icons you choose to always show sit right on the bar. A Control Center has quick settings.
+- **The notch.** Rest the pointer at the middle of the top edge for what's playing, your clipboard history and the Shelf.
+- **Share with your phone.** Send files, photos and text between your PC and an iPhone or Android phone over your own Wi-Fi, with no account or cloud. It isn't encrypted on your network, so avoid it on public Wi-Fi.
+- **Mac makeover (optional).** Window buttons, pointers, sounds, a font, icons and wallpaper for Windows. All off to begin with, and one button puts the originals back.
 - **Mac-style notifications.** Banners slide in at the top (you choose where), and a bell on the top bar opens the list. **Win+N** opens it too.
 - **Mac-style volume and brightness pop-ups.** The volume keys change the volume in sixteen steps like a Mac.
 - **Privacy and system indicators.** The top bar shows when an app uses the microphone, camera or location, and when Windows needs a restart for an update.
@@ -39,6 +42,19 @@ Run it and click **Install**. MacGlass starts straight away and from then on sta
 - **Smart hiding.** The dock and top bar step aside when a window needs the space. Rest the pointer at the screen edge to bring them back; you can set how high and how wide that rest spot is.
 - **Second monitor support, themes and animation speed.** All of it is in **Settings**, including following Windows' light and dark mode. After each update, a short **What's new** window shows what was added.
 
+## 📁 Mac icons, step by step
+
+1. In MacGlass, open **Settings > Appearance** and turn on **Mac icons**. This covers drives, This PC, the Recycle Bin and your own folders (Documents, Downloads and so on), and changes no Windows files.
+2. Ordinary folders in Medium, Large and Extra large view keep Windows' look, because Windows draws them from one of its own files. To change those too, scroll to **Large folder icons (optional, advanced)**:
+   - **Make a restore point** with the button there.
+   - **Save your work.** File Explorer restarts.
+   - Click **Replace…** and choose **Yes** when Windows asks for permission.
+   - If some folders still look the same, restart the PC.
+
+**To undo it**, use **Put Windows' back…** in the same place, **Settings > General > Restore Windows look**, or uninstall MacGlass. If Windows ever can't show its icons, open Terminal as administrator and run `sfc /scannow`; it puts Windows' own files back.
+
+MacGlass replaces one Windows file (`imageres.dll.mun`) with a copy that holds its own icons, and keeps the original. Nothing needs downloading or turning off. If your antivirus objects, leave it on and skip this step. Skip it on a work or school PC too. A big Windows update may bring Windows' icons back; MacGlass tells you, and you can do the step again.
+
 ## ↩️ Going back to the normal taskbar
 
 - **For a moment:** right-click the top bar → **MacGlass settings** to turn features off.
@@ -46,7 +62,7 @@ Run it and click **Install**. MacGlass starts straight away and from then on sta
 
 ## 💬 Feedback and problems
 
-Please [open an issue](https://github.com/kodebuck/MacGlass-releases/issues). Tell us your Windows version and what happened. If you can, attach the log file from `Documents\MacGlass\run.log`.
+Please [open an issue](https://github.com/kodebuck/MacGlass-releases/issues). Tell us your Windows version and what happened. If you can, attach the log file: press Win+R, type `%LOCALAPPDATA%\MacGlass` and look for `run.log`. Have a look through it first: it lists the programs you use.
 
 ## Updates
 
