@@ -16,18 +16,20 @@ Run it and click **Install**. MacGlass starts straight away and from then on sta
 ## ✨ What you get
 
 - **Real frosted glass.** The dock, top bar and panels blur whatever is behind them. Several themes, including **Liquid glass**, which bends what is behind it, and **Pure glass**, which is clear glass with no colour of its own.
-- **Glass dock.** Icons magnify under the pointer. You can pin your apps, drag to reorder and drop files onto apps. Hold a dragged file over an app's icon and its window comes forward, so you can drop the file anywhere in it; if the app isn't open, it opens. Drop any folder on the dock to keep it as a stack, next to Downloads and the Recycle Bin. Red badges show an app's new notifications.
+- **Glass dock.** Icons magnify under the pointer. You can pin your apps, drag to reorder and drop files onto apps. Hold a dragged file over an app's icon and its window comes forward, so you can drop the file anywhere in it; if the app isn't open, it opens. Drop any folder on the dock to keep it as a stack, next to Downloads and the Recycle Bin. Right-click an icon for its menu, with the app's name at the top. Red badges show an app's new notifications.
+- **Websites and your old taskbar pins.** Right-click the Apps icon in the dock to add a website, pick one from your bookmarks, or bring over the apps and websites pinned on the Windows taskbar.
 - **Windows that fly into the dock.** Minimized windows shrink into their own dock icon and come back from it.
 - **Window previews and jump lists.** Hover a running app to see its windows. Right-click it for recent files and tasks.
-- **Top bar.** It shows the app you're in plus Wi-Fi, sound, battery, keyboard language, clock and calendar, and all your tray icons. Icons you choose to always show sit right on the bar. A Control Center has quick settings.
+- **Top bar.** It shows the app you're in plus Wi-Fi, sound, battery, keyboard language, clock and calendar, and all your tray icons. Icons you choose to always show sit right on the bar. A Control Center has quick settings, and its Bluetooth panel shows your devices with their battery and connects headphones and speakers with a click.
 - **The notch.** Rest the pointer at the middle of the top edge for what's playing, your clipboard history and the Shelf.
 - **Share with your phone.** Send files, photos and text between your PC and an iPhone or Android phone over your own Wi-Fi, with no account or cloud. It isn't encrypted on your network, so avoid it on public Wi-Fi.
-- **Mac makeover (optional).** Window buttons, pointers, sounds, a font, icons and wallpaper for Windows. All off to begin with, and one button puts the originals back.
+- **Mac makeover (optional).** Pointers, sounds, a font, icons and wallpaper for Windows. All off to begin with, and one button puts the originals back.
+- **Mac icons for your files (optional).** Zip, text, PDF, Office, picture, music, video, code and other files, as white pages or coloured squares. Turn them on in **Settings > Appearance > Mac file icons**; no permission needed, and Windows' own icons come back when you switch it off.
 - **Mac-style notifications.** Banners slide in at the top (you choose where), and a bell on the top bar opens the list. **Win+N** opens it too.
 - **Mac-style volume and brightness pop-ups.** The volume keys change the volume in sixteen steps like a Mac.
 - **Privacy and system indicators.** The top bar shows when an app uses the microphone, camera or location, and when Windows needs a restart for an update.
 - **On-screen keyboard.** It's one click away on the top bar, with Mac keyboard colours.
-- **All apps (Launchpad-style).** Every app on the PC, in the same folders as the Start menu, with search.
+- **All apps (Launchpad-style).** Every app on the PC, in the same folders as the Start menu or all together, with search. You choose the size of the icons and the space between them.
 - **Spotlight-style search.** Press **Alt+Space**. It finds apps, Windows settings and system tools, your recent files and files in your folders, newest first. The Start menu searches the same way.
 - **Mac-style app switcher.** **Alt+Tab** shows your open apps as big icons, one per app, like Cmd+Tab.
 - **Quick Look.** Select a file or folder in File Explorer and press **Space** to preview it.
@@ -39,6 +41,7 @@ Run it and click **Install**. MacGlass starts straight away and from then on sta
   - apps that need attention bounce in the dock;
   - USB drives can be ejected from the top bar;
   - right-click the top bar for Task Manager.
+- **Smooth on fast screens.** The dock, top bar, windows and panels move at your screen's full speed, 120 or 144 Hz included.
 - **Smart hiding.** The dock and top bar step aside when a window needs the space. Rest the pointer at the screen edge to bring them back; you can set how high and how wide that rest spot is.
 - **Second monitor support, themes and animation speed.** All of it is in **Settings**, including following Windows' light and dark mode. After each update, a short **What's new** window shows what was added.
 
@@ -66,4 +69,4 @@ Please [open an issue](https://github.com/kodebuck/MacGlass-releases/issues). Te
 
 ## Updates
 
-Installed copies check for new versions on their own and update quietly when the PC isn't busy. Every version is listed under [Releases](https://github.com/kodebuck/MacGlass-releases/releases).
+Installed copies check for new versions on their own and update quietly when the PC isn't busy. From version 1.9.6 on, MacGlass installs an update only if it is signed with MacGlass's own key. Every version is listed under [Releases](https://github.com/kodebuck/MacGlass-releases/releases).
